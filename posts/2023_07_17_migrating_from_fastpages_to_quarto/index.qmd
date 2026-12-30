@@ -5,7 +5,6 @@ date: 2023-07-17
 toc: true
 categories: [meta, quarto]
 format: html
-image: "https://source.unsplash.com/npxXWgQ33ZQ"
 ---
 
 ## Why migrate?
