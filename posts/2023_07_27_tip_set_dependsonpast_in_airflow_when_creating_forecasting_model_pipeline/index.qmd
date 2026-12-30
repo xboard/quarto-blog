@@ -7,7 +7,6 @@ toc: true
 categories: [airflow, data engineering]
 format: html
 draft: false
-image: "https://source.unsplash.com/Em2hPK55o8g"
 ---
 
 

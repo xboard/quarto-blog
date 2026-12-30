@@ -7,7 +7,6 @@ toc: true
 categories: [software development, tools, python]
 format: html
 draft: false
-image: "https://source.unsplash.com/s8OO2-t-HmQ"
 ---
 
 ## Improve Your Python Dependency Management with pip-tools 
